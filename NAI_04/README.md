@@ -1,6 +1,6 @@
 # Klasyfikacja danych z użyciem Drzewa Decyzyjnego i SVM
 
-**Autor:**
+**Autorzy:**
 Michał Kujawa
 Łukasz Dahm
 
