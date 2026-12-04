@@ -7,7 +7,7 @@ Opis problemu:
     porównanie różnych funkcji jądra (kernel) i parametrów w SVM,
     obliczenie metryk jakości klasyfikacji oraz predykcję dla przykładowych danych.
 
-Autor:
+Autorzy:
     Michał Kujawa
     Łukasz Dahm
 
