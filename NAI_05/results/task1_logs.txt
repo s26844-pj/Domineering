@@ -1,0 +1,37 @@
+=== ZADANIE 1: Klasyfikacja zbioru Rice ===
+Liczba próbek: train=3048, test=762, klasy=['Cammeo', 'Osmancik']
+
+--- Decision Tree (Accuracy: 0.8976) ---
+              precision    recall  f1-score   support
+
+      Cammeo       0.89      0.87      0.88       326
+    Osmancik       0.91      0.92      0.91       436
+
+    accuracy                           0.90       762
+   macro avg       0.90      0.89      0.90       762
+weighted avg       0.90      0.90      0.90       762
+
+--- SVM RBF (Accuracy: 0.9108) ---
+              precision    recall  f1-score   support
+
+      Cammeo       0.91      0.87      0.89       326
+    Osmancik       0.91      0.94      0.92       436
+
+    accuracy                           0.91       762
+   macro avg       0.91      0.91      0.91       762
+weighted avg       0.91      0.91      0.91       762
+
+--- Sieć neuronowa MLP (Accuracy: 0.9094) ---
+              precision    recall  f1-score   support
+
+      Cammeo       0.90      0.89      0.89       326
+    Osmancik       0.92      0.92      0.92       436
+
+    accuracy                           0.91       762
+   macro avg       0.91      0.91      0.91       762
+weighted avg       0.91      0.91      0.91       762
+
+=== PODSUMOWANIE ACCURACY ===
+Decision Tree     : 89.76%
+SVM (RBF)         : 91.08%
+Neural Net (MLP)  : 90.94%

@@ -1,0 +1,45 @@
+=== ZADANIE 2: Rozpoznawanie zwierząt (CIFAR-10) ===
+Mapowanie etykiet (CIFAR-10 -> lokalne): {2: 0, 3: 1, 4: 2, 5: 3, 6: 4, 7: 5}
+Klasy (0..5): ['bird', 'cat', 'deer', 'dog', 'frog', 'horse']
+Zbiór: train=(30000, 32, 32, 3), test=(6000, 32, 32, 3), unikalne etykiety=[0, 1, 2, 3, 4, 5]
+
+>>> Trening Small CNN...
+
+>>> Trening Large CNN...
+
+--- Small_CNN ---
+Liczba parametrów : 281,990
+Czas treningu     : 40.4 s
+Test loss         : 0.8731
+Test accuracy     : 67.75%
+              precision    recall  f1-score   support
+
+        bird       0.61      0.70      0.66      1000
+         cat       0.57      0.53      0.55      1000
+        deer       0.72      0.59      0.65      1000
+         dog       0.65      0.60      0.63      1000
+        frog       0.75      0.84      0.79      1000
+       horse       0.76      0.80      0.78      1000
+
+    accuracy                           0.68      6000
+   macro avg       0.68      0.68      0.67      6000
+weighted avg       0.68      0.68      0.67      6000
+
+
+--- Large_CNN ---
+Liczba parametrów : 403,366
+Czas treningu     : 93.1 s
+Test loss         : 0.7022
+Test accuracy     : 75.78%
+              precision    recall  f1-score   support
+
+        bird       0.80      0.68      0.74      1000
+         cat       0.69      0.57      0.62      1000
+        deer       0.72      0.83      0.77      1000
+         dog       0.73      0.71      0.72      1000
+        frog       0.76      0.92      0.83      1000
+       horse       0.86      0.84      0.85      1000
+
+    accuracy                           0.76      6000
+   macro avg       0.76      0.76      0.75      6000
+weighted avg       0.76      0.76      0.75      6000

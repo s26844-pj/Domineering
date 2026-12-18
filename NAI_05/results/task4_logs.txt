@@ -1,0 +1,28 @@
+=== ZADANIE 4: Analiza sentymentu recenzji filmowych (IMDB) ===
+Zbiór: train=(25000, 200), test=(25000, 200), vocab_size=10000, max_len=200
+
+Test loss     : 0.3348
+Test accuracy : 85.92%
+
+=== RAPORT KLASYFIKACJI ===
+              precision    recall  f1-score   support
+
+   Negatywna       0.84      0.89      0.86     12500
+   Pozytywna       0.88      0.83      0.86     12500
+
+    accuracy                           0.86     25000
+   macro avg       0.86      0.86      0.86     25000
+weighted avg       0.86      0.86      0.86     25000
+
+=== TEST NA WŁASNYCH RECENZJACH ===
+Recenzja : This movie was absolutely fantastic! Great acting, brilliant story and amazing ending.
+Wynik    : Pozytywna (prawdopodobieństwo pozytywnej: 0.9217)
+
+Recenzja : Terrible waste of time. Boring plot, bad dialogue and awful characters.
+Wynik    : Negatywna (prawdopodobieństwo pozytywnej: 0.0125)
+
+Recenzja : I really enjoyed watching this film, the soundtrack and visuals were wonderful!
+Wynik    : Pozytywna (prawdopodobieństwo pozytywnej: 0.8541)
+
+Recenzja : Not worth watching at all, painfully slow and completely predictable.
+Wynik    : Negatywna (prawdopodobieństwo pozytywnej: 0.1744)
